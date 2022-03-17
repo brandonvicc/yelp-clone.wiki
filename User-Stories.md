@@ -71,4 +71,9 @@
   * When I am on the `/businesses` page:
     * I can view the news reviews
       * So that I can see what businesses are getting reviews
-
+## Likes
+### Create/Delete Likes
+* As a logged in user, I want to be able to like/unlike reviews.
+  * When I am on the `/businesses/:id` page:
+    * I can like/unlike a review by clicking an icon/button.
+      * So that I can like/unlike on the reviews I agree with or disagree with.
