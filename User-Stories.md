@@ -44,8 +44,11 @@
 ### Viewing Business
 * As any type of user, I want to be able to view all the businesses.
   * When I am on the `/businesses` page:
-    * I can view the most recent businesses
-      * So that I can see what businesses others have recently created or have the most reviews.
+    * I can view the all businesses
+      * So that I can see all the created businesses and click the title to view more information.
+  * When I am on the `/businesses/:id` page:
+    * I can view specific business indicated by id.
+      * So that I can view more information about the business or leave a review.
 
 ## Reviews
 ### Create Review
