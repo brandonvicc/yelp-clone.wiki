@@ -39,7 +39,7 @@
 ### Edit Business
 * As a logged in user, I want to be able to edit my business by clicking an Edit button associated with the business anywhere that business appears.
  * When I'm on the `/businesses/:id` and `/businesses` pages:
-    * I can click "Edit to make permanent changes to the business I have posted.
+    * I can click "Edit" to make permanent changes to the business I have posted.
       * So I can fix my errors and provide further information for my business.
 ### Viewing Business
 * As any type of user, I want to be able to view all the businesses.
