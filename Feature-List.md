@@ -19,3 +19,6 @@
 # 3. Likes
 * Logged User has ability to like reviews.
 * Logged User can delete own likes.
+
+# 4. Search
+* User can search for business based off the Business name, state, or zipcode.
