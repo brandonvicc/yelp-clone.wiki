@@ -73,8 +73,6 @@
     * I can view the reviews for a specific business.
       * So that I can see what reviews other people have posted to the current business.
 
-
-# Future Additions
 ## Likes
 ### Create/Delete Likes
 * As a logged in user, I want to be able to like/unlike reviews.
